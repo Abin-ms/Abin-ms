@@ -23,8 +23,6 @@
   </ul>
 </div>
 
-
-
 <!-- <table  style=" border:none ">
 <tr>
 <td width="40%">
