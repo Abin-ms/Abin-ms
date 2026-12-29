@@ -7,10 +7,6 @@
 <div align="center">
   <h3>| Software Developer | Computer Science Graduate | Self Learner | Problem Solver |</h3>
 </div>
-
-
-
-
 <div id="user-content-toc">
   <ul align="center">
     <summary>
@@ -43,7 +39,7 @@
 <div id="user-content-toc">
   <ul align="center">
     <summary>
-      <h2 style="display: inline-block">🛠️ Technologies & Tools</h2>
+      <h2 style="display: inline-block">Technologies & Tools</h2>
     </summary>
   </ul>
 </div>
