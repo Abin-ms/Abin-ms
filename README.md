@@ -1,8 +1,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Abin%20M.S&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" /> 
-</p> -->
+</p> 
 <!--horizontal divider-->
-
  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 <div align="center">
   <h3>| Software Developer | Computer Science Graduate | Self Learner | Problem Solver |</h3>
@@ -14,9 +13,6 @@
     </summary>
   </ul>
 </div>
-
-
-
 <!-- <a href="https://github.com/Abin-ms"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg"><img src="assets/btn-github-light.svg" alt="@Abin-ms"></picture></a> <a href="https://github.com/Abin-ms/check-the-imposter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-imposter-dark.svg"><img src="assets/btn-imposter-light.svg" alt="check-the-imposter"></picture></a> 
 <a href="https://github.com/Abin-ms/java-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-java-dark.svg"><img src="assets/btn-java-light.svg" alt="java-projects"></picture></a> -->
 
@@ -90,7 +86,13 @@
     src="https://raw.githubusercontent.com/Abin-ms/Abin-ms/output/github-snake.svg"
     alt="GitHub Contribution Snake"
   />
-
+<div align="center">
+  
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/live-spotify-recent-dark.svg">
+    <img src="assets/live-spotify-recent-light.svg" width="418" alt="Spotify Live Vinyl: Aruarian Dance by Nujabes">
+  </picture>
+</div>
 </picture>
 
 </div>
@@ -178,17 +180,6 @@
 ###  "Learn → Build → Break → Debug → Improve → Repeat."
 
 </div>
-
-<br>
-
-<div align="center">
-  <h3>Spotify Live Vinyl</h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/live-spotify-recent-dark.svg">
-    <img src="assets/live-spotify-recent-light.svg" width="418" alt="Spotify Live Vinyl: Aruarian Dance by Nujabes">
-  </picture>
-</div>
-
 <br>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
