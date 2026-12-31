@@ -86,27 +86,26 @@
     src="https://raw.githubusercontent.com/Abin-ms/Abin-ms/output/github-snake.svg"
     alt="GitHub Contribution Snake"
   />
+
+</picture>
+
+</div>
+
 <div align="center">
-  
+  <p align="center">
+<img src="https://streak-stats.demolab.com?user=Abin-ms&theme=tokyonight&hide_border=true"/>
+</p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/live-spotify-recent-dark.svg">
     <img src="assets/live-spotify-recent-light.svg" width="418" alt="Spotify Live Vinyl: Aruarian Dance by Nujabes">
   </picture>
 </div>
-</picture>
-
-</div>
-
-<p align="center">
+   <p align="center">
   <img src="tulkun/tulkun.gif" width="640" alt="GitTulkun swimming" />
-</p>  
+</p> 
 
 
-<p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Abin-ms&theme=tokyonight&hide_border=true"/>
-
-</p>
 
 <!-- ======================= GITHUB STATISTICS ======================= -->
 
