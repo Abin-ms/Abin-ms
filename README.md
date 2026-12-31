@@ -33,7 +33,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dock-dark.svg"><img src="assets/dock-light.svg" width="100%" alt="Java, OOP, Collections, Stream API, SQL, DSA"></picture> -->
 
-</div>
+<!-- </div> -->
 
 
 <!-- <table  style=" border:none ">
@@ -69,30 +69,6 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,git,github,vscode,react,django&perline=11" />
   </a>
-</p>
-
-
-<!-- ======================= DATABASE ======================= -->
-
-<div id="user-content-toc">
-  <ul align="center">
-    <summary>
-      <h2 style="display: inline-block"> Database</h2>
-    </summary>
-  </ul>
-</div>
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql&perline=5"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/SQL-Oracle-red?style=for-the-badge&logo=oracle&logoColor=white"/>
-<img src="https://img.shields.io/badge/Database-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white"/>
-
 </p>
 
 <!-- ======================= STREAK ======================= -->
