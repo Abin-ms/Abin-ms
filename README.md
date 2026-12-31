@@ -1,9 +1,9 @@
-<!-- <p align="center">
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Abin%20M.S&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" /> 
 </p> -->
 <!--horizontal divider-->
 
-<!-- <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+ <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 <div align="center">
   <h3>| Software Developer | Computer Science Graduate | Self Learner | Problem Solver |</h3>
 </div>
@@ -13,11 +13,9 @@
       <h2 style="display: inline-block">Learn. Build. Debug. Improve. </h2>
     </summary>
   </ul>
-</div> -->
+</div>
 
-<div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Abin M.S, Java developer"></picture>
 
 <!-- <a href="https://github.com/Abin-ms"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg"><img src="assets/btn-github-light.svg" alt="@Abin-ms"></picture></a> <a href="https://github.com/Abin-ms/check-the-imposter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-imposter-dark.svg"><img src="assets/btn-imposter-light.svg" alt="check-the-imposter"></picture></a> 
 <a href="https://github.com/Abin-ms/java-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-java-dark.svg"><img src="assets/btn-java-light.svg" alt="java-projects"></picture></a> -->
