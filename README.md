@@ -205,6 +205,16 @@
 
 <br>
 
+<div align="center">
+  <h3>Spotify Live Vinyl</h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/live-spotify-recent-dark.svg">
+    <img src="assets/live-spotify-recent-light.svg" width="418" alt="Spotify Live Vinyl: Aruarian Dance by Nujabes">
+  </picture>
+</div>
+
+<br>
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <div align="center">
