@@ -95,10 +95,10 @@
   <p align="center">
 <img src="https://streak-stats.demolab.com?user=Abin-ms&theme=tokyonight&hide_border=true"/>
 </p>
-  <picture>
+  <!-- <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/live-spotify-recent-dark.svg">
     <img src="assets/live-spotify-recent-light.svg" width="418" alt="Spotify Live Vinyl: Aruarian Dance by Nujabes">
-  </picture>
+  </picture> -->
 </div>
    <p align="center">
   <img src="tulkun/tulkun.gif" width="640" alt="GitTulkun swimming" />
